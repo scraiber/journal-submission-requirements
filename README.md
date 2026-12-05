@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22134469.svg)](https://doi.org/10.5281/zenodo.22134469)
 
-Normalized submission requirements for **7,239 academic journals**, collected from
+Normalized submission requirements for **14,975 academic journals**, collected from
 each journal's own author guidelines and mapped to fields via
 [OpenAlex](https://openalex.org).
 
@@ -14,17 +14,17 @@ Per-journal pages: [scraiber.com/journals](https://scraiber.com/journals)
 
 | File | Rows | Description |
 |---|---|---|
-| `data/journals.csv` | 7,239 | One row per journal: name, publisher, ISSNs, homepage, OpenAlex id, domain/field/subfield, h-index, citation and work counts, manuscript types, number of tracked requirement rules |
-| `data/requirements.csv` | 44,114 | One row per published requirement value: journal slug, manuscript type, category, key (e.g. `word_limit`, `abstract_word_limit`, `reference_limit`), value, unit, source URL |
+| `data/journals.csv` | 14,975 | One row per journal: name, publisher, ISSNs, homepage, OpenAlex id, domain/field/subfield, h-index, citation and work counts, manuscript types, number of tracked requirement rules |
+| `data/requirements.csv` | 83,463 | One row per published requirement value: journal slug, manuscript type, category, key (e.g. `word_limit`, `abstract_word_limit`, `reference_limit`), value, unit, source URL |
 | `stats/stats.json` | — | Aggregates used on the analysis page: medians, quartiles, histograms, per-field breakdowns |
 
-### Headline numbers (2026-08-27)
+### Headline numbers (2026-12-05)
 
-- Median article **word limit**: 7,500 words (1,692 journals publish one)
-- Median **abstract word limit**: 250 words; 91% of the 4,715 journals with a
+- Median article **word limit**: 7,000 words (5,356 journals publish one)
+- Median **abstract word limit**: 250 words; 89% of the 10,526 journals with a
   published abstract limit use one of just four values: 150, 200, 250 or 300 words
-- Median **reference limit**: 50 references
-- Field coverage via OpenAlex: 100% of journals mapped to a primary field
+- Median **reference limit**: 40 references
+- Field coverage via OpenAlex: 14,964 of 14,975 journals (99.9%) mapped to a primary field
   (26 fields across 4 domains)
 
 ## Method

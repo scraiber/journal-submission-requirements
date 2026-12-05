@@ -1,739 +1,827 @@
 {
- "generated": "2026-08-27",
- "total_journals": 7239,
- "journals_with_values": 6673,
- "total_requirement_rules": 86631,
- "total_published_values": 44114,
- "field_mapped": 7239,
+ "generated": "2026-12-05",
+ "total_journals": 14975,
+ "journals_with_values": 13741,
+ "total_requirement_rules": 193816,
+ "total_published_values": 83463,
+ "field_mapped": 14964,
  "overall": {
   "word_limit": {
-   "n": 1692,
-   "median": 7500.0,
-   "p25": 5000.0,
-   "p75": 10000.0,
-   "mean": 7425.0,
+   "n": 5356,
+   "median": 7000,
+   "p25": 5000,
+   "p75": 9000,
+   "mean": 7264,
    "most_common": [
     [
      8000,
-     297
+     909
     ],
     [
      10000,
-     239
+     727
     ],
     [
      5000,
-     152
+     556
     ],
     [
      6000,
-     141
-    ],
-    [
-     3000,
-     106
-    ],
-    [
-     7000,
-     105
+     466
     ],
     [
      4000,
-     105
+     387
+    ],
+    [
+     7000,
+     366
+    ],
+    [
+     3000,
+     365
     ],
     [
      9000,
-     91
+     264
     ]
    ]
   },
   "abstract_word_limit": {
-   "n": 4715,
+   "n": 10526,
    "median": 250,
-   "p25": 200.0,
-   "p75": 250.0,
-   "mean": 238.7,
+   "p25": 200,
+   "p75": 250,
+   "mean": 238,
    "most_common": [
     [
      250,
-     2833
+     5006
     ],
     [
      200,
-     682
-    ],
-    [
-     150,
-     421
+     2062
     ],
     [
      300,
-     377
+     1183
+    ],
+    [
+     150,
+     1103
     ],
     [
      350,
-     154
+     386
     ],
     [
      100,
-     119
-    ],
-    [
-     500,
-     24
+     349
     ],
     [
      400,
-     21
+     88
+    ],
+    [
+     450,
+     84
     ]
    ]
   },
   "reference_limit": {
-   "n": 403,
-   "median": 50,
-   "p25": 35.0,
-   "p75": 60.0,
-   "mean": 51.5,
+   "n": 1354,
+   "median": 40,
+   "p25": 30,
+   "p75": 50,
+   "mean": 47,
    "most_common": [
     [
      50,
-     118
+     349
     ],
     [
      40,
-     70
+     236
     ],
     [
      30,
-     57
+     225
     ],
     [
      60,
-     35
+     101
     ],
     [
      100,
-     27
+     72
     ],
     [
-     80,
-     19
-    ],
-    [
-     35,
-     18
-    ],
-    [
-     75,
-     13
-    ]
-   ]
-  },
-  "display_item_limit": {
-   "n": 459,
-   "median": 7,
-   "p25": 5.0,
-   "p75": 8.0,
-   "mean": 6.8,
-   "most_common": [
-    [
-     8,
-     119
-    ],
-    [
-     6,
-     106
-    ],
-    [
-     5,
-     60
-    ],
-    [
-     10,
-     48
-    ],
-    [
-     7,
-     41
-    ],
-    [
-     4,
-     28
-    ],
-    [
-     1,
-     22
-    ],
-    [
-     3,
-     8
-    ]
-   ]
-  },
-  "page_limit": {
-   "n": 717,
-   "median": 25,
-   "p25": 12.0,
-   "p75": 35.0,
-   "mean": 24.7,
-   "most_common": [
-    [
-     40,
-     84
-    ],
-    [
-     30,
-     75
-    ],
-    [
-     10,
-     75
+     25,
+     68
     ],
     [
      35,
      65
     ],
     [
-     25,
-     64
+     20,
+     40
+    ]
+   ]
+  },
+  "display_item_limit": {
+   "n": 1319,
+   "median": 6,
+   "p25": 5,
+   "p75": 8,
+   "mean": 7,
+   "most_common": [
+    [
+     8,
+     303
     ],
     [
+     6,
+     293
+    ],
+    [
+     5,
+     233
+    ],
+    [
+     10,
+     142
+    ],
+    [
+     7,
+     108
+    ],
+    [
+     4,
+     58
+    ],
+    [
+     15,
+     53
+    ],
+    [
+     1,
+     49
+    ]
+   ]
+  },
+  "page_limit": {
+   "n": 1946,
+   "median": 20,
+   "p25": 12,
+   "p75": 30,
+   "mean": 22,
+   "most_common": [
+    [
      20,
-     61
+     246
+    ],
+    [
+     25,
+     241
+    ],
+    [
+     30,
+     220
+    ],
+    [
+     10,
+     185
+    ],
+    [
+     15,
+     152
+    ],
+    [
+     40,
+     142
     ],
     [
      12,
-     42
+     128
     ],
     [
-     8,
-     35
+     35,
+     127
     ]
    ]
   },
   "keywords_max": {
-   "n": 2065,
+   "n": 6153,
    "median": 6,
-   "p25": 5.0,
-   "p75": 8.0,
-   "mean": 6.9,
+   "p25": 5,
+   "p75": 8,
+   "mean": 7,
    "most_common": [
     [
      6,
-     668
+     1913
     ],
     [
      5,
-     488
+     1702
     ],
     [
      10,
-     341
-    ],
-    [
-     7,
-     250
+     967
     ],
     [
      8,
-     157
+     742
     ],
     [
-     12,
-     85
+     7,
+     482
     ],
     [
      3,
-     44
+     126
+    ],
+    [
+     12,
+     105
     ],
     [
      4,
-     27
+     86
     ]
    ]
   },
   "figure_limit": {
-   "n": 178,
-   "median": 6.5,
-   "p25": 5.0,
-   "p75": 10.0,
-   "mean": 7.5,
+   "n": 436,
+   "median": 7,
+   "p25": 5,
+   "p75": 10,
+   "mean": 8,
    "most_common": [
     [
      10,
-     37
+     104
     ],
     [
      5,
-     33
+     66
     ],
     [
      6,
-     26
+     62
     ],
     [
      8,
-     21
+     56
     ],
     [
      4,
-     13
-    ],
-    [
-     7,
-     12
-    ],
-    [
-     2,
-     10
+     31
     ],
     [
      12,
-     9
+     22
+    ],
+    [
+     3,
+     22
+    ],
+    [
+     2,
+     19
     ]
    ]
   },
   "title_character_limit": {
-   "n": 716,
-   "median": 50.0,
-   "p25": 40.0,
-   "p75": 120.0,
-   "mean": 78.5,
+   "n": 1180,
+   "median": 60,
+   "p25": 40,
+   "p75": 120,
+   "mean": 85,
    "most_common": [
     [
      40,
-     260
+     349
     ],
     [
      150,
-     68
+     137
     ],
     [
      100,
-     48
-    ],
-    [
-     50,
-     47
-    ],
-    [
-     30,
-     41
-    ],
-    [
-     120,
-     38
-    ],
-    [
-     70,
-     37
+     87
     ],
     [
      60,
-     26
+     79
+    ],
+    [
+     50,
+     78
+    ],
+    [
+     120,
+     65
+    ],
+    [
+     30,
+     54
+    ],
+    [
+     70,
+     43
     ]
    ]
   },
   "running_title_character_limit": {
-   "n": 295,
-   "median": 40,
-   "p25": 40.0,
-   "p75": 50.0,
-   "mean": 45.7,
+   "n": 761,
+   "median": 50,
+   "p25": 40,
+   "p75": 50,
+   "mean": 49,
    "most_common": [
     [
      40,
-     174
+     305
     ],
     [
      50,
-     62
+     224
     ],
     [
      60,
-     18
+     78
     ],
     [
      45,
-     16
-    ],
-    [
-     70,
-     5
-    ],
-    [
-     54,
-     4
+     41
     ],
     [
      80,
-     3
+     22
     ],
     [
-     30,
-     3
+     75,
+     21
+    ],
+    [
+     70,
+     10
+    ],
+    [
+     100,
+     10
     ]
    ]
   }
  },
  "word_limit_histogram": [
   {
-   "label": "0\u20133k",
+   "label": "0–3k",
    "lo": 0,
    "hi": 2999,
-   "n": 53
+   "n": 164
   },
   {
-   "label": "3\u20134k",
+   "label": "3–4k",
    "lo": 3000,
    "hi": 3999,
-   "n": 180
+   "n": 606
   },
   {
-   "label": "4\u20135k",
+   "label": "4–5k",
    "lo": 4000,
    "hi": 4999,
-   "n": 145
+   "n": 477
   },
   {
-   "label": "5\u20136k",
+   "label": "5–6k",
    "lo": 5000,
    "hi": 5999,
-   "n": 175
+   "n": 614
   },
   {
-   "label": "6\u20137k",
+   "label": "6–7k",
    "lo": 6000,
    "hi": 6999,
-   "n": 157
+   "n": 516
   },
   {
-   "label": "7\u20138k",
+   "label": "7–8k",
    "lo": 7000,
    "hi": 7999,
-   "n": 145
+   "n": 497
   },
   {
-   "label": "8\u20139k",
+   "label": "8–9k",
    "lo": 8000,
    "hi": 8999,
-   "n": 313
+   "n": 961
   },
   {
-   "label": "9\u201310k",
+   "label": "9–10k",
    "lo": 9000,
    "hi": 9999,
-   "n": 96
+   "n": 279
   },
   {
    "label": "10k+",
    "lo": 10000,
    "hi": 40000,
-   "n": 428
+   "n": 1242
   }
  ],
  "abstract_common": [
   [
    250,
-   2833
+   5006
   ],
   [
    200,
-   682
-  ],
-  [
-   150,
-   421
+   2062
   ],
   [
    300,
-   377
+   1183
+  ],
+  [
+   150,
+   1103
   ],
   [
    350,
-   154
+   386
   ],
   [
    100,
-   119
-  ],
-  [
-   500,
-   24
+   349
   ],
   [
    400,
-   21
+   88
+  ],
+  [
+   450,
+   84
+  ],
+  [
+   500,
+   82
   ],
   [
    120,
-   19
-  ],
-  [
-   125,
-   10
+   41
   ]
  ],
  "by_field": {
-  "Engineering": {
-   "journals": 648,
-   "abstract_word_limit": {
-    "n": 464,
-    "median": 250.0
-   },
-   "word_limit": {
-    "n": 91,
-    "median": 7500
-   }
-  },
-  "Mathematics": {
-   "journals": 124,
-   "abstract_word_limit": {
-    "n": 89,
-    "median": 250
-   }
-  },
   "Medicine": {
-   "journals": 1411,
+   "journals": 2999,
    "word_limit": {
-    "n": 311,
+    "n": 1174,
     "median": 4000
    },
    "abstract_word_limit": {
-    "n": 796,
-    "median": 250.0
+    "n": 2077,
+    "median": 250
    },
    "reference_limit": {
-    "n": 179,
-    "median": 45
+    "n": 669,
+    "median": 40
+   }
+  },
+  "Social Sciences": {
+   "journals": 2371,
+   "word_limit": {
+    "n": 1286,
+    "median": 8000
+   },
+   "abstract_word_limit": {
+    "n": 1660,
+    "median": 200
+   },
+   "reference_limit": {
+    "n": 71,
+    "median": 30
+   }
+  },
+  "Engineering": {
+   "journals": 1089,
+   "word_limit": {
+    "n": 233,
+    "median": 7000
+   },
+   "abstract_word_limit": {
+    "n": 778,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 57,
+    "median": 40
+   }
+  },
+  "Arts and Humanities": {
+   "journals": 962,
+   "word_limit": {
+    "n": 567,
+    "median": 9000
+   },
+   "abstract_word_limit": {
+    "n": 678,
+    "median": 200
+   },
+   "reference_limit": {
+    "n": 20,
+    "median": 25
+   }
+  },
+  "Agricultural and Biological Sciences": {
+   "journals": 847,
+   "word_limit": {
+    "n": 221,
+    "median": 7000
+   },
+   "abstract_word_limit": {
+    "n": 574,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 56,
+    "median": 40
+   }
+  },
+  "Biochemistry, Genetics and Molecular Biology": {
+   "journals": 817,
+   "word_limit": {
+    "n": 218,
+    "median": 5000
+   },
+   "abstract_word_limit": {
+    "n": 569,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 98,
+    "median": 50
+   }
+  },
+  "Environmental Science": {
+   "journals": 674,
+   "word_limit": {
+    "n": 224,
+    "median": 8000
+   },
+   "abstract_word_limit": {
+    "n": 458,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 42,
+    "median": 50
    }
   },
   "Business, Management and Accounting": {
-   "journals": 304,
+   "journals": 629,
+   "word_limit": {
+    "n": 284,
+    "median": 8000
+   },
    "abstract_word_limit": {
-    "n": 201,
+    "n": 435,
     "median": 250
    },
+   "reference_limit": {
+    "n": 18,
+    "median": 30
+   }
+  },
+  "Psychology": {
+   "journals": 629,
    "word_limit": {
-    "n": 124,
-    "median": 9000.0
+    "n": 216,
+    "median": 8000
+   },
+   "abstract_word_limit": {
+    "n": 447,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 26,
+    "median": 42.5
+   }
+  },
+  "Computer Science": {
+   "journals": 565,
+   "word_limit": {
+    "n": 68,
+    "median": 8000
+   },
+   "abstract_word_limit": {
+    "n": 396,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 21,
+    "median": 30
+   }
+  },
+  "Economics, Econometrics and Finance": {
+   "journals": 546,
+   "word_limit": {
+    "n": 183,
+    "median": 8000
+   },
+   "abstract_word_limit": {
+    "n": 405,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 25,
+    "median": 40
+   }
+  },
+  "Health Professions": {
+   "journals": 324,
+   "word_limit": {
+    "n": 135,
+    "median": 4000
+   },
+   "abstract_word_limit": {
+    "n": 199,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 64,
+    "median": 35
+   }
+  },
+  "Mathematics": {
+   "journals": 308,
+   "word_limit": {
+    "n": 16,
+    "median": 4700
+   },
+   "abstract_word_limit": {
+    "n": 232,
+    "median": 250
+   }
+  },
+  "Earth and Planetary Sciences": {
+   "journals": 304,
+   "word_limit": {
+    "n": 75,
+    "median": 8000
+   },
+   "abstract_word_limit": {
+    "n": 207,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 15,
+    "median": 50
+   }
+  },
+  "Neuroscience": {
+   "journals": 299,
+   "word_limit": {
+    "n": 79,
+    "median": 6000
+   },
+   "abstract_word_limit": {
+    "n": 215,
+    "median": 250
+   },
+   "reference_limit": {
+    "n": 22,
+    "median": 50
+   }
+  },
+  "Materials Science": {
+   "journals": 277,
+   "word_limit": {
+    "n": 52,
+    "median": 6000
+   },
+   "abstract_word_limit": {
+    "n": 220,
+    "median": 250
+   }
+  },
+  "Physics and Astronomy": {
+   "journals": 272,
+   "word_limit": {
+    "n": 35,
+    "median": 5000
+   },
+   "abstract_word_limit": {
+    "n": 204,
+    "median": 250
    }
   },
   "Chemistry": {
-   "journals": 154,
+   "journals": 233,
    "word_limit": {
-    "n": 22,
-    "median": 5600.0
+    "n": 37,
+    "median": 5600
    },
    "abstract_word_limit": {
-    "n": 107,
+    "n": 169,
     "median": 250
    }
   },
   "Decision Sciences": {
-   "journals": 84,
+   "journals": 172,
+   "word_limit": {
+    "n": 60,
+    "median": 9000
+   },
    "abstract_word_limit": {
-    "n": 59,
+    "n": 124,
+    "median": 250
+   }
+  },
+  "Dentistry": {
+   "journals": 130,
+   "word_limit": {
+    "n": 49,
+    "median": 4500
+   },
+   "abstract_word_limit": {
+    "n": 94,
     "median": 250
    },
-   "word_limit": {
-    "n": 24,
-    "median": 10000.0
-   }
-  },
-  "Computer Science": {
-   "journals": 323,
-   "abstract_word_limit": {
-    "n": 212,
-    "median": 250.0
-   },
-   "word_limit": {
-    "n": 27,
-    "median": 8000
-   }
-  },
-  "Neuroscience": {
-   "journals": 209,
-   "word_limit": {
+   "reference_limit": {
     "n": 37,
-    "median": 5000
-   },
-   "abstract_word_limit": {
-    "n": 140,
-    "median": 250.0
+    "median": 40
    }
   },
-  "Energy": {
-   "journals": 46,
-   "abstract_word_limit": {
-    "n": 35,
-    "median": 250
-   }
-  },
-  "Materials Science": {
-   "journals": 148,
-   "abstract_word_limit": {
-    "n": 118,
-    "median": 250.0
-   },
+  "Immunology and Microbiology": {
+   "journals": 126,
    "word_limit": {
-    "n": 18,
-    "median": 5800.0
-   }
-  },
-  "Earth and Planetary Sciences": {
-   "journals": 193,
-   "word_limit": {
-    "n": 34,
-    "median": 8000.0
+    "n": 39,
+    "median": 6000
    },
    "abstract_word_limit": {
-    "n": 138,
-    "median": 250.0
-   }
-  },
-  "Environmental Science": {
-   "journals": 410,
-   "word_limit": {
-    "n": 74,
-    "median": 7500.0
-   },
-   "abstract_word_limit": {
-    "n": 281,
+    "n": 89,
     "median": 250
    },
    "reference_limit": {
     "n": 20,
-    "median": 50.0
+    "median": 50
    }
   },
-  "Biochemistry, Genetics and Molecular Biology": {
-   "journals": 567,
+  "Energy": {
+   "journals": 109,
    "word_limit": {
-    "n": 102,
-    "median": 5300.0
-   },
-   "abstract_word_limit": {
-    "n": 353,
-    "median": 250
-   },
-   "reference_limit": {
-    "n": 46,
-    "median": 50.0
-   }
-  },
-  "Physics and Astronomy": {
-   "journals": 165,
-   "abstract_word_limit": {
-    "n": 126,
-    "median": 250.0
-   }
-  },
-  "Health Professions": {
-   "journals": 169,
-   "word_limit": {
-    "n": 50,
-    "median": 4400.0
-   },
-   "abstract_word_limit": {
-    "n": 85,
-    "median": 250
-   },
-   "reference_limit": {
-    "n": 24,
-    "median": 37.5
-   }
-  },
-  "Agricultural and Biological Sciences": {
-   "journals": 365,
-   "abstract_word_limit": {
-    "n": 242,
-    "median": 250.0
-   },
-   "word_limit": {
-    "n": 68,
-    "median": 7500.0
-   }
-  },
-  "Social Sciences": {
-   "journals": 839,
-   "word_limit": {
-    "n": 388,
-    "median": 9000.0
-   },
-   "abstract_word_limit": {
-    "n": 562,
-    "median": 200.0
-   }
-  },
-  "Immunology and Microbiology": {
-   "journals": 88,
-   "abstract_word_limit": {
-    "n": 51,
-    "median": 250
-   },
-   "word_limit": {
-    "n": 17,
+    "n": 18,
     "median": 6000
+   },
+   "abstract_word_limit": {
+    "n": 81,
+    "median": 250
    }
   },
-  "Psychology": {
-   "journals": 345,
-   "abstract_word_limit": {
-    "n": 227,
-    "median": 250
-   },
+  "Pharmacology, Toxicology and Pharmaceutics": {
+   "journals": 98,
    "word_limit": {
-    "n": 90,
-    "median": 8000.0
-   }
-  },
-  "Economics, Econometrics and Finance": {
-   "journals": 314,
-   "abstract_word_limit": {
-    "n": 221,
-    "median": 250
+    "n": 29,
+    "median": 6000
    },
-   "word_limit": {
-    "n": 76,
-    "median": 8000.0
+   "abstract_word_limit": {
+    "n": 77,
+    "median": 250
    }
   },
   "Nursing": {
-   "journals": 47,
+   "journals": 96,
+   "word_limit": {
+    "n": 32,
+    "median": 5000
+   },
    "abstract_word_limit": {
-    "n": 31,
+    "n": 67,
     "median": 250
+   },
+   "reference_limit": {
+    "n": 16,
+    "median": 32.5
    }
   },
   "Veterinary": {
-   "journals": 17
-  },
-  "Arts and Humanities": {
-   "journals": 164,
+   "journals": 56,
    "word_limit": {
-    "n": 85,
-    "median": 9000
+    "n": 17,
+    "median": 5000
    },
    "abstract_word_limit": {
-    "n": 91,
-    "median": 200
-   }
-  },
-  "Dentistry": {
-   "journals": 56,
-   "abstract_word_limit": {
-    "n": 33,
+    "n": 36,
     "median": 250
    }
   },
   "Chemical Engineering": {
-   "journals": 9
-  },
-  "Pharmacology, Toxicology and Pharmaceutics": {
-   "journals": 40,
+   "journals": 32,
    "abstract_word_limit": {
-    "n": 31,
+    "n": 27,
     "median": 250
    }
   }
@@ -741,69 +829,69 @@
  "top_publishers": [
   [
    "Elsevier BV",
-   1534
+   2048
   ],
   [
    "Springer Science+Business Media",
-   1083
+   1542
   ],
   [
    "Wiley",
-   931
-  ],
-  [
-   "SAGE Publishing",
-   536
-  ],
-  [
-   "Oxford University Press",
-   279
+   1319
   ],
   [
    "Taylor & Francis",
-   256
+   1299
   ],
   [
-   "Cambridge University Press",
-   214
+   "SAGE Publishing",
+   818
   ],
   [
-   "BioMed Central",
-   195
-  ],
-  [
-   "Emerald Publishing Limited",
-   145
+   "Oxford University Press",
+   356
   ],
   [
    "Multidisciplinary Digital Publishing Institute",
-   139
+   329
+  ],
+  [
+   "Cambridge University Press",
+   287
+  ],
+  [
+   "BioMed Central",
+   245
   ],
   [
    "Springer Nature",
-   121
+   213
   ],
   [
-   "Nature Portfolio",
-   86
-  ],
-  [
-   "American Chemical Society",
-   64
-  ],
-  [
-   "American Psychological Association",
-   55
+   "Emerald Publishing Limited",
+   186
   ],
   [
    "Frontiers Media",
-   55
+   172
+  ],
+  [
+   "Routledge",
+   145
+  ],
+  [
+   "Hindawi Publishing Corporation",
+   112
+  ],
+  [
+   "Brill",
+   92
   ]
  ],
  "by_domain": {
-  "Physical Sciences": 2220,
-  "Health Sciences": 1700,
-  "Social Sciences": 2050,
-  "Life Sciences": 1269
+  "Social Sciences": 5309,
+  "Physical Sciences": 3863,
+  "Health Sciences": 3605,
+  "Life Sciences": 2187
  }
 }

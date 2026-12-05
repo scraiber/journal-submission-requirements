@@ -9,7 +9,7 @@ repository-code: "https://github.com/scraiber/journal-submission-requirements"
 url: "https://scraiber.com/journal-statistics"
 license: CC-BY-4.0
 doi: 10.5281/zenodo.22134469
-date-released: "2026-08-27"
+date-released: "2026-12-05"
 keywords:
   - academic publishing
   - journals
@@ -19,5 +19,5 @@ keywords:
   - scholarly communication
 abstract: >-
   Normalized submission requirements (word limits, abstract limits, reference
-  caps and other numeric rules) for 7,239 academic journals, collected from
+  caps and other numeric rules) for 14,975 academic journals, collected from
   each journal's own author guidelines and mapped to fields via OpenAlex.
